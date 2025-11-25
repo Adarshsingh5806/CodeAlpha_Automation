@@ -1,0 +1,4 @@
+bob@example.com
+carol123@some-domain.org
+dave@company.co.uk
+eve+tag@domain.com

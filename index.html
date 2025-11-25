@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Task Automation</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main>
+    <h1>Task Automation</h1>
+
+    <section>
+      <h2>Move .jpg files</h2>
+      <p>Place .jpg files into `input/images` then click run.</p>
+      <button id="run-move">Run move_jpgs</button>
+      <pre id="move-output"></pre>
+    </section>
+
+    <section>
+      <h2>Extract emails</h2>
+      <p>Uses `sample_emails.txt` by default.</p>
+      <button id="run-extract">Run extract_emails</button>
+      <pre id="extract-output"></pre>
+    </section>
+
+    <section>
+      <h2>Scrape title</h2>
+      <label>URL: <input id="scrape-url" value="https://example.com"></label>
+      <button id="run-scrape">Run scrape_title</button>
+      <pre id="scrape-output"></pre>
+    </section>
+
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
